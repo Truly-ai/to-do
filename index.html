@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cute To-Do ✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>✨ Cute To-Do</h1>
+
+    <!-- Progress -->
+    <div class="progress">
+      <div class="bar"><div class="fill" id="progressFill"></div></div>
+      <div class="label"><span id="progressText">0 / 0 done</span></div>
+    </div>
+
+    <!-- Add task -->
+    <form id="taskForm" class="task-form">
+      <input id="taskTitle" type="text" placeholder="What’s the task, darling?" autocomplete="off" />
+      <input id="taskDate" type="date" />
+      <button type="submit">Add ✨</button>
+    </form>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="today">Today</button>
+      <button data-filter="upcoming">Upcoming</button>
+      <button data-filter="done">Done</button>
+    </div>
+
+    <!-- Task list (grouped by date) -->
+    <div id="groups" class="groups"></div>
+
+    <div class="actions">
+      <button id="clearDone">Clear completed 🧹</button>
+      <button id="exportJson">Export JSON ⤴️</button>
+    </div>
+  </div>
+
+  <!-- tiny celebration hearts -->
+  <div id="celebrate"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
